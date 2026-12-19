@@ -1,10 +1,14 @@
 # 运筹学期末研习室
 
+**[在线打开运筹学期末研习室 →](https://xiyv-ai.github.io/operations-research-review/)**
+
+首次访问需加载约 75 MB 的课件与题库。在线版和离线版的学习记录分别保存在浏览器中。
+
 一个可以离线使用的中文运筹学复习网站。每节先展示核心公式和卷面步骤，遇到不懂的地方，可以在原页展开推导、例题和完整计算表。
 
 **9 章 · 34 节知识讲解 · 139 个课件题组 · 2 道教材选做 · 748 页课件索引**
 
-## 打开网站
+## 离线使用
 
 1. [下载项目 ZIP](https://github.com/xiyv-ai/operations-research-review/archive/refs/heads/main.zip)，解压到本地。
 2. 用 Chrome、Edge 等现代浏览器打开 `index.html`。无需安装依赖、启动服务器或登录账号。
